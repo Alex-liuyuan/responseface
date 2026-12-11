@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+data/
+models/
+runs/
+work/
+source/
+Figures/
+table_*.tex

@@ -1,0 +1,17 @@
+{
+  "budget": 48000,
+  "controller_checkpoint_sha256": "90d817ecb7db13f72661d178a5fb3a1254dbde662c97fdb0d2f9c84d015f7a97",
+  "deep_suspicion_tau": -0.55,
+  "gold_during_execution": false,
+  "mmbench_circular_offset": 0.55,
+  "role_model": "qwen3.5-35b-a3b",
+  "shared_tools": [
+    "python_calculator",
+    "visual_inspector",
+    "legal_case_analyzer",
+    "table_text_cross_check",
+    "deep_verification_auditor"
+  ],
+  "steps": 12,
+  "terminal_rule": "Commit the current version after a registered accept when finish is legal; arbitrate after review withdrawal."
+}

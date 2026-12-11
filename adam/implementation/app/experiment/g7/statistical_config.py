@@ -1,0 +1,7 @@
+from __future__ import annotations
+
+
+G7_STATISTICS_VERSION = "g7-base-question-statistics-v1"
+G7_DEFAULT_CONFIDENCE_LEVEL = 0.95
+G7_DEFAULT_BOOTSTRAP_RESAMPLES = 10_000
+G7_DEFAULT_STATISTICS_SEED = 20260716

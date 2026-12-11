@@ -1,0 +1,43 @@
+{
+  "budget": 48000,
+  "controller_checkpoint_sha256": "90d817ecb7db13f72661d178a5fb3a1254dbde662c97fdb0d2f9c84d015f7a97",
+  "controller_version": "v19_budget_safe_rival_audit",
+  "deep_suspicion_tau": -0.55,
+  "goals": {
+    "factorial": "positive Holm-adjusted main effects (p < 0.05)",
+    "paired_interval_lower_above_zero": true,
+    "primary_pp": 5.0,
+    "wrong_draft_pp": 10.0
+  },
+  "gold_during_execution": false,
+  "implementation": {
+    "eval_qwen4b_paper_v19.py": "e80ce8d2876c1b847ca295b153fc63b97349f3d9b940d281bb371a39ac4b6901",
+    "qwen4b_controller.py": "e6bc7070b89fa63e0b4af9b3c4c517351eaa4a4be883b35118d32490c53a41c4",
+    "qwen4b_controller_v16.py": "46c1fca613a484202f090364d3c1434e1393f858a884e9e6cceec20f49a19f2d",
+    "qwen4b_controller_v18.py": "bcfdbb403fff113bff9c26cf71aba1f13ef152810e05f11b53b7750cca980c14",
+    "qwen4b_controller_v19.py": "b1b530db1d0dc0412f0de16d244f2565d81cdb1bf42e65370bd1a06a3312b4bc",
+    "run_paper_adma.py": "fb53530558c614579f7d990061abe9b7848f4c97f38250c75d933666178c7ebc",
+    "test_paper_adma_commit.py": "aa907a0bf7b0deb3fd22dafaf879e7ed75f1edf77da81a0510fe5f23e8ff996a",
+    "tools_v16.py": "e9d9793c6034757d08f40f8024a91749e573b97683c2f9de74dd0662ae4e6a33",
+    "tools_v18.py": "ad8b9b7f3f6ee7b0c7fb8108ef6c851e7d46ad9fb5a1cc60960e15c66ef8bd73",
+    "tools_v19.py": "c136d81d9dc46e1614e65105e517d325fd41db2b1cb3ab70316ad089b13909c7"
+  },
+  "mmbench_circular_offset": 0.55,
+  "release": "adma-cited-comparison-acceptance-20261127",
+  "role_model": "qwen3.6-35b-a3b",
+  "router_threshold_override": null,
+  "run_type": "independent_confirmation_qwen4b_v19_budget_safe_rival_audit",
+  "shared_tools": [
+    "python_calculator",
+    "visual_inspector",
+    "legal_case_analyzer",
+    "table_text_cross_check",
+    "deep_verification_auditor"
+  ],
+  "steps": 12,
+  "suspicion_tau_override": null,
+  "terminal_rule": "Commit the current version after a registered accept when finish is legal; arbitrate after review withdrawal.",
+  "tool_permissions": "identical_across_fixed_and_generated_arms",
+  "workers": 12,
+  "first_source": "adma_paper_qwen4b_v16_confirm640_36_20261201"
+}

@@ -1,0 +1,372 @@
+[
+  {
+    "base_id": "lawQA/test/48177",
+    "domain": "lawqa",
+    "input": [
+      "120a1de18dc6a6a4db5ee10bcb191d981334a69e6ab77995f5260ece29873e3c"
+    ]
+  },
+  {
+    "base_id": "FinQA/train/HII/2013/page_116.pdf-3",
+    "domain": "finqa",
+    "input": [
+      "a450797908d60e2099e1963bf7e3380ea80a8e0b9894b5692004b89d2c039526"
+    ]
+  },
+  {
+    "base_id": "104",
+    "domain": "mmbench",
+    "input": [
+      "672490a2a10c0e488a22f77cf91a578f33af339c5eae201094c533b7e83daa4f",
+      "b2bc5ea141963dbf797d6cd25da00e56e32543d52f39eea2063ab094d62963ed",
+      "249db8f5b2c7ed3918cd2142e3e63bd10be01a566188261cd7d82eae3867aada",
+      "d274c10688ffc1076525d19f064e19bbc5fba4ff39d1353f590580c9e3455079"
+    ]
+  },
+  {
+    "base_id": "275",
+    "domain": "mmstar",
+    "input": [
+      "0e74fe316c4aa5bf246a1e95518a49e89c48aac83b4d8094a0eb273294a8ab37"
+    ]
+  },
+  {
+    "base_id": "lawQA/test/50233",
+    "domain": "lawqa",
+    "input": [
+      "b7d7539907aaad1f1b9e74d37f384d1cade8e6ddd55a21d5ee263bd9dcae3784"
+    ]
+  },
+  {
+    "base_id": "FinQA/train/RL/2011/page_14.pdf-2",
+    "domain": "finqa",
+    "input": [
+      "4d6a4147e15b4c81e89f3828dd3c3e4055a1148592270518d52abfa373045560"
+    ]
+  },
+  {
+    "base_id": "3202",
+    "domain": "mmbench",
+    "input": [
+      "e0b69b220bf7f3430d02a09151b2c878944a75933b6b42702e2613844f8026b9",
+      "195360e7082f10619a31cfee63585e6cf7726deb6f73532bf65b27341f05740e",
+      "775786a25688efdb680758e5df57c77cca58db81a34269467ffea0f76b36e095",
+      "f30c0b5e2f6abd5e048781421c61136e759d2832c73e1c2a6067e1d890323ad7"
+    ]
+  },
+  {
+    "base_id": "41",
+    "domain": "mmstar",
+    "input": [
+      "03167ea075f96e34bf0926dc1ffefe0678248ed443a7f712af5307e286000a40"
+    ]
+  },
+  {
+    "base_id": "lawQA/test/52787",
+    "domain": "lawqa",
+    "input": [
+      "791052a5c708e5de14c4d5b9f36037883aa12a5b21370f2739266fc8e3086462"
+    ]
+  },
+  {
+    "base_id": "FinQA/train/DISCA/2017/page_41.pdf-2",
+    "domain": "finqa",
+    "input": [
+      "d678c6215a3ccec39f83181e066c93caa474cbd57770b6b9603d5aa9c1fea0dd"
+    ]
+  },
+  {
+    "base_id": "1657",
+    "domain": "mmbench",
+    "input": [
+      "797583d59230e93dcd9b891824633834cb65b5628a5bad6fe518856fd917e158",
+      "1d314c786a1f13290a9fbb6f9dc0ef705861a3d16965d2f37beb52b1c4ab938a",
+      "8573c46c8fce6d85e00ee14e2e219071fcc3f0dad316648cd92f93fd86a3c7a3",
+      "b7078e78d07b18f6389df82e48dbac0986c323515238d1ad2f04453da9711255"
+    ]
+  },
+  {
+    "base_id": "441",
+    "domain": "mmstar",
+    "input": [
+      "ce40c99bbbaaede206af1194b7867091fd041c6770c2650f366029e211f75f43"
+    ]
+  },
+  {
+    "base_id": "lawQA/test/48687",
+    "domain": "lawqa",
+    "input": [
+      "b35fa14d442fb0b72beefb9c34123074c47143e1a3903b9d6806fd719dbaf9e0"
+    ]
+  },
+  {
+    "base_id": "FinQA/train/AMAT/2016/page_30.pdf-1",
+    "domain": "finqa",
+    "input": [
+      "0310920516e9cd9d224dce351b72445d94dcb7d20076b6bcc61116c699226071"
+    ]
+  },
+  {
+    "base_id": "75",
+    "domain": "mmbench",
+    "input": [
+      "dff88bb809cb0dc7033f1352863b45aa03b7b9e7d34bcca012b7c8c4c8aad320",
+      "9ef719c69482456e89f968f7f7c194a9e2c376219052c8538a4344fb21d5afaa",
+      "50274b73fa83bb8f5ac72cd3b0dab97fef6f85743475106237e3b46f02090b55",
+      "0f86735952636a9b7a93a476f6b33dcc45133d6615bb840e775e911b0d19065b"
+    ]
+  },
+  {
+    "base_id": "639",
+    "domain": "mmstar",
+    "input": [
+      "69f017fe84be790a81ba3825e1869867589bd6dd0de040022365d4b8c43d5c64"
+    ]
+  },
+  {
+    "base_id": "lawQA/test/51281",
+    "domain": "lawqa",
+    "input": [
+      "364989e6ea35443c13a460be227a52723635d51469722c08ea0ad290e55df06e"
+    ]
+  },
+  {
+    "base_id": "FinQA/train/BDX/2016/page_21.pdf-1",
+    "domain": "finqa",
+    "input": [
+      "ab88698f1d21a7acc16edcf358e7b98485c4701e2a53990fa5359266ce3eeaac"
+    ]
+  },
+  {
+    "base_id": "448",
+    "domain": "mmbench",
+    "input": [
+      "f1c11f22d0a21885129342f8583383b3855b5d9c96847c3527e79d8f4ee351e3",
+      "1d23104337dec67e7d840ec94369b45f1058bc674e3ce7d68abd598362bd05e1"
+    ]
+  },
+  {
+    "base_id": "976",
+    "domain": "mmstar",
+    "input": [
+      "6f4652e48d199f3226700ab9b1624915b6e927577026d7b0ecc2ed8b1c5eb719"
+    ]
+  },
+  {
+    "base_id": "lawQA/test/52311",
+    "domain": "lawqa",
+    "input": [
+      "730a731ce64ce44cedea1a1da28c5428d4521f7ff83c879029a947ab0be32fcf"
+    ]
+  },
+  {
+    "base_id": "FinQA/train/MAR/2010/page_55.pdf-1",
+    "domain": "finqa",
+    "input": [
+      "ef661bd2b6dc25d2431fdd0dc86b06a742c14ba848dee930af73a9efd95fdaf5"
+    ]
+  },
+  {
+    "base_id": "3427",
+    "domain": "mmbench",
+    "input": [
+      "6c8eb5ef4f66e799a61f059d6cbf8508d684aae73b1cdca199ec13553d6d9ab6",
+      "4f040a2f24abb09ffd3262fc6b7c27f7c3880d39fbc03e30c6367352f17ad9d7",
+      "f8b653f35e41da6e9b5b4e0cae3c31107295a9987891099eda1a9a33b02cedb3",
+      "cca49acb1f3b38a159beeedd41a91dac6671505963be0338a7b673a381d00c6d"
+    ]
+  },
+  {
+    "base_id": "479",
+    "domain": "mmstar",
+    "input": [
+      "dd302951c87bef57e0a2dca4cf07f1962bc54b443616d3a08a357feb9be1acf9"
+    ]
+  },
+  {
+    "base_id": "lawQA/test/48484",
+    "domain": "lawqa",
+    "input": [
+      "982a2799b3ef4e2703da26e314f082fde9d8c8b89fd5ef793a05cee51a30e46e"
+    ]
+  },
+  {
+    "base_id": "FinQA/train/AAPL/2010/page_42.pdf-4",
+    "domain": "finqa",
+    "input": [
+      "1adf3fe76e27f934a37d0b76c702703c36595081e633348879dab46519d24320"
+    ]
+  },
+  {
+    "base_id": "3724",
+    "domain": "mmbench",
+    "input": [
+      "a1efb3b58bc7384c3e2bcfcade337be3bec99ae686746e764e63706bedf603d1",
+      "63e10ae71f51bcab1b561cb0e2df776634001506d1193e04c34c918b18dbf132",
+      "10243eaae82da60e77c99866433c8f2ce08dfecee82876f5e50f604efae24561",
+      "12db67c89dee90ae0042846eba90336efe7c89087a5cd4a5f293dec3da41a31e"
+    ]
+  },
+  {
+    "base_id": "860",
+    "domain": "mmstar",
+    "input": [
+      "d698ee5e00d444988110f6b44cb73e0b6fa83e4c4c1fe94427e4fa0c74b18af5"
+    ]
+  },
+  {
+    "base_id": "lawQA/test/49581",
+    "domain": "lawqa",
+    "input": [
+      "65c8851ef76792411e5372e086c0f4ee70374a359f831016fe3fb5597a13d275"
+    ]
+  },
+  {
+    "base_id": "FinQA/train/KIM/2009/page_25.pdf-3",
+    "domain": "finqa",
+    "input": [
+      "0f8e302918142fecc5bc7cac15e7d6fb2853d7d571c73421bed31d8cee02a074"
+    ]
+  },
+  {
+    "base_id": "359",
+    "domain": "mmbench",
+    "input": [
+      "7425beb4e6c2a77bc2a4fe5484f1fa7d71efb20a422258ff7b36545d23e11606",
+      "11aef8564a11b564d94b1b71da26612292b9783f99c1150d65282ebf5114a551",
+      "1405452a6b0d9c883dca6e6da0e35eefed2d0339509e5637661c99bf118d58b0",
+      "108c3be73804aadf79432427d39e711c804bfcc5490733b7eb8144785267e03f"
+    ]
+  },
+  {
+    "base_id": "718",
+    "domain": "mmstar",
+    "input": [
+      "074e64627e2a01ffa24002e58df35b0f0f51455833a08da1d613f6473df719eb"
+    ]
+  },
+  {
+    "base_id": "lawQA/test/48410",
+    "domain": "lawqa",
+    "input": [
+      "712b6c6966e14ab25a1e715353945cca56243f9b4a2039d070ab79d09da4a3c9"
+    ]
+  },
+  {
+    "base_id": "FinQA/train/PKG/2006/page_28.pdf-2",
+    "domain": "finqa",
+    "input": [
+      "1165acbab54d9e72c3001327c989e872152b55ea546515ddb89f227c3ccb9153"
+    ]
+  },
+  {
+    "base_id": "3244",
+    "domain": "mmbench",
+    "input": [
+      "18fb07e423d0677b9e8601672cd8276888d941a1b345241faee5f285764df50b",
+      "960989cde803ebfe0660846cddaf08f80fd1fa5239556255b99c86f64dbd05ac",
+      "77aba9729f04799532113a670337af3b6a64956a746f48d5206e76d6951b7d16",
+      "77aead340122fefecfa09c667dc52bfe664c4fd5fb4940c301d26a93aa4551eb"
+    ]
+  },
+  {
+    "base_id": "895",
+    "domain": "mmstar",
+    "input": [
+      "9b0ffe1a4ab162cfdb37401d772b69cf123b8c2f0ed72a238d6270bc8a79063a"
+    ]
+  },
+  {
+    "base_id": "lawQA/test/48160",
+    "domain": "lawqa",
+    "input": [
+      "37a4b4d3b73f009a010b2d45d10f4661084cc82528417806a42fc767459c55bc"
+    ]
+  },
+  {
+    "base_id": "FinQA/train/IP/2014/page_104.pdf-2",
+    "domain": "finqa",
+    "input": [
+      "98801c9751b98172abd6eb69aaedf74da0688f3d31b2493673969b84f8d72511"
+    ]
+  },
+  {
+    "base_id": "3366",
+    "domain": "mmbench",
+    "input": [
+      "c6a36139d31656993a89fedd12ea3fded3350f5624ece83313ffc7844e02321d",
+      "e6e5f9a24c5491eb516b17bdb71323fa0f1ed19700f138af96ad6cfa81fbf131",
+      "c548bfed78d2c17076dd65288434658cad70f5a709f7a91692a547591caee499",
+      "2965df2b79aa58264d5e076016f5054df61cc490c8692c1cbc39b821462da2a6"
+    ]
+  },
+  {
+    "base_id": "912",
+    "domain": "mmstar",
+    "input": [
+      "e9e149025b328299ede9e6db7693369b82b050563c94cbad90f8e0424513d122"
+    ]
+  },
+  {
+    "base_id": "lawQA/test/51255",
+    "domain": "lawqa",
+    "input": [
+      "3aaaacce4b55c3e3ac434f685c17e753876a354e1dc890e7c55c8b47aebe687e"
+    ]
+  },
+  {
+    "base_id": "FinQA/train/IPG/2016/page_24.pdf-2",
+    "domain": "finqa",
+    "input": [
+      "33137e4297f13cf82ce9096954761cddac324586d818b7c6998efe55276c7b48"
+    ]
+  },
+  {
+    "base_id": "3499",
+    "domain": "mmbench",
+    "input": [
+      "b81cae6d5475cfe94b498f3b4bb002ddce13ce7fcce7bc92f4571d5c1de3603b",
+      "fa730b285960268917d38c8d2544a73e9f4f4d3d0010162da81db923d5072d05",
+      "8ffea65696ab3c7612d0664e1387f07ad96e6f266c0f000bc174760ac4622edd",
+      "7e0c41cf7f519c494362d0337ea164539d7d3467278f7102e8e191303381eecb"
+    ]
+  },
+  {
+    "base_id": "1494",
+    "domain": "mmstar",
+    "input": [
+      "8a2fc6347b778fcffdc55284edaf9c266aea0f6518275b92c40006df02e462b7"
+    ]
+  },
+  {
+    "base_id": "lawQA/test/49253",
+    "domain": "lawqa",
+    "input": [
+      "544b84b99c2303cee0e889eda40ce40b6cb3dd54e4473c8d3d3f14381b8f3931"
+    ]
+  },
+  {
+    "base_id": "FinQA/train/INTC/2017/page_46.pdf-3",
+    "domain": "finqa",
+    "input": [
+      "29163df34b7d19b237f7dfad6c6069a2740445e02d672ce31e352c7f1ecfc1ed"
+    ]
+  },
+  {
+    "base_id": "662",
+    "domain": "mmbench",
+    "input": [
+      "f3ef090d867b89363059253cd010269eaee97cf81bb2d7d9feee03bdc307663a",
+      "835115e1b232c4f238debce784a46d09cc69e236325d60f40d3c658961956aaa",
+      "996da26618557479128f608cf8332369d7c01f9e61b5c663481b44810ea47e11",
+      "1fa5f88402df0773c5dc546fb926355f574ca7f0b15f7a415dd93a8cf899051e"
+    ]
+  },
+  {
+    "base_id": "1347",
+    "domain": "mmstar",
+    "input": [
+      "f9ae854855a3262a945b769802adcc5ff53b51430daef10bfe887bfc5dd349aa"
+    ]
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "fixed_challenge": {
+    "decisions": 2972,
+    "invalid_issued_directives": 0,
+    "terminal_policy_abstained": 16,
+    "terminal_step_limit": 33,
+    "trajectories": 528
+  },
+  "generated_challenge": {
+    "decisions": 2302,
+    "invalid_issued_directives": 0,
+    "terminal_policy_abstained": 32,
+    "terminal_step_limit": 7,
+    "trajectories": 528
+  },
+  "learned_fixed": {
+    "decisions": 3808,
+    "invalid_issued_directives": 0,
+    "terminal_policy_abstained": 24,
+    "terminal_shared_proposal_failed": 39,
+    "terminal_step_limit": 34,
+    "trajectories": 1081
+  },
+  "learned_generated": {
+    "decisions": 3202,
+    "invalid_issued_directives": 0,
+    "terminal_policy_abstained": 37,
+    "terminal_shared_proposal_failed": 39,
+    "terminal_step_limit": 3,
+    "trajectories": 1081
+  },
+  "rule_fixed": {
+    "decisions": 5750,
+    "invalid_issued_directives": 0,
+    "terminal_policy_abstained": 25,
+    "terminal_shared_proposal_failed": 39,
+    "terminal_step_limit": 85,
+    "trajectories": 1081
+  },
+  "rule_generated": {
+    "decisions": 4147,
+    "invalid_issued_directives": 0,
+    "terminal_policy_abstained": 53,
+    "terminal_shared_proposal_failed": 39,
+    "terminal_step_limit": 6,
+    "trajectories": 1081
+  },
+  "single": {
+    "decisions": 0,
+    "invalid_issued_directives": 0,
+    "terminal_missing_submission": 42,
+    "trajectories": 1081
+  }
+}

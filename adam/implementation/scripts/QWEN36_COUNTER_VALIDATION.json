@@ -1,0 +1,256 @@
+{
+  "model": "qwen3.6-35b-a3b",
+  "requests_checked": 24,
+  "domains": [
+    "finqa",
+    "lawqa",
+    "mmbench",
+    "mmstar"
+  ],
+  "native_difference_min": 0,
+  "native_difference_max": 0,
+  "reservation_margin": 256,
+  "passed": true,
+  "rows": [
+    {
+      "domain": "finqa",
+      "base_id": "FinQA/train/HII/2013/page_116.pdf-3",
+      "native_count": 838,
+      "actual_prompt_tokens": 838,
+      "difference": 0,
+      "upper_bound": 1094,
+      "within_bound": true,
+      "response_sha256": "059f60f9c554c2cd62da14a9b55bf33a9cc959931fdd0cb1456d1d215b9540bf"
+    },
+    {
+      "domain": "finqa",
+      "base_id": "FinQA/train/RL/2011/page_14.pdf-2",
+      "native_count": 889,
+      "actual_prompt_tokens": 889,
+      "difference": 0,
+      "upper_bound": 1145,
+      "within_bound": true,
+      "response_sha256": "7cb9afc7049235a20dc2156d71f056a098cd28ce22e3ec3986f6191056b15638"
+    },
+    {
+      "domain": "finqa",
+      "base_id": "FinQA/train/DISCA/2017/page_41.pdf-2",
+      "native_count": 2031,
+      "actual_prompt_tokens": 2031,
+      "difference": 0,
+      "upper_bound": 2287,
+      "within_bound": true,
+      "response_sha256": "3c67bb0912161a568168512e2d8f2be5ebc22b7ce5f8b236391a4368fc9b71c0"
+    },
+    {
+      "domain": "finqa",
+      "base_id": "FinQA/train/AMAT/2016/page_30.pdf-1",
+      "native_count": 469,
+      "actual_prompt_tokens": 469,
+      "difference": 0,
+      "upper_bound": 725,
+      "within_bound": true,
+      "response_sha256": "99757f3b45c7bf20f776b5d8b946578ec7833e978dc3cc5524c9fd81990951b3"
+    },
+    {
+      "domain": "finqa",
+      "base_id": "FinQA/train/BDX/2016/page_21.pdf-1",
+      "native_count": 917,
+      "actual_prompt_tokens": 917,
+      "difference": 0,
+      "upper_bound": 1173,
+      "within_bound": true,
+      "response_sha256": "c3302d5c7f774e529ce49bd3b09fd5903203aa32fd4fc8d03b2006587e3e0b00"
+    },
+    {
+      "domain": "finqa",
+      "base_id": "FinQA/train/MAR/2010/page_55.pdf-1",
+      "native_count": 964,
+      "actual_prompt_tokens": 964,
+      "difference": 0,
+      "upper_bound": 1220,
+      "within_bound": true,
+      "response_sha256": "f3f1439315020bca9c382b4c27159d83201ac7b75de2c89dfb2440630746a5a4"
+    },
+    {
+      "domain": "lawqa",
+      "base_id": "lawQA/test/48177",
+      "native_count": 541,
+      "actual_prompt_tokens": 541,
+      "difference": 0,
+      "upper_bound": 797,
+      "within_bound": true,
+      "response_sha256": "fea8a22ddae2937a6117ee3b7dfbd613e973040128a345cfdc6a3d3d668a9a33"
+    },
+    {
+      "domain": "lawqa",
+      "base_id": "lawQA/test/50233",
+      "native_count": 646,
+      "actual_prompt_tokens": 646,
+      "difference": 0,
+      "upper_bound": 902,
+      "within_bound": true,
+      "response_sha256": "2c784d43437051acaea62377b273ba72ce26e4c633da0a878fbfd3d0a389b18f"
+    },
+    {
+      "domain": "lawqa",
+      "base_id": "lawQA/test/52787",
+      "native_count": 773,
+      "actual_prompt_tokens": 773,
+      "difference": 0,
+      "upper_bound": 1029,
+      "within_bound": true,
+      "response_sha256": "4db29494591da54a5e9735a4d5320d8aca7bf3ff9e964100e8e27a633d07f9df"
+    },
+    {
+      "domain": "lawqa",
+      "base_id": "lawQA/test/48687",
+      "native_count": 532,
+      "actual_prompt_tokens": 532,
+      "difference": 0,
+      "upper_bound": 788,
+      "within_bound": true,
+      "response_sha256": "02bfcb87b60cd561482bdb69bd6aedae562ea41858cb2d511d4424076deebee4"
+    },
+    {
+      "domain": "lawqa",
+      "base_id": "lawQA/test/51281",
+      "native_count": 529,
+      "actual_prompt_tokens": 529,
+      "difference": 0,
+      "upper_bound": 785,
+      "within_bound": true,
+      "response_sha256": "df26df69ee4c08aa962bd9bd34667cd7115261f885328aa906b2536c18cc344d"
+    },
+    {
+      "domain": "lawqa",
+      "base_id": "lawQA/test/52311",
+      "native_count": 614,
+      "actual_prompt_tokens": 614,
+      "difference": 0,
+      "upper_bound": 870,
+      "within_bound": true,
+      "response_sha256": "f931d7c78a50be33149a9d618c72903940e579312cd2ff003865f7b7519b9779"
+    },
+    {
+      "domain": "mmbench",
+      "base_id": "104",
+      "native_count": 294,
+      "actual_prompt_tokens": 294,
+      "difference": 0,
+      "upper_bound": 550,
+      "within_bound": true,
+      "response_sha256": "2e7fd5ae48563adde694970cf515582b20a7e1c342a95bf7bef2d0f617f9c3c4"
+    },
+    {
+      "domain": "mmbench",
+      "base_id": "3202",
+      "native_count": 123,
+      "actual_prompt_tokens": 123,
+      "difference": 0,
+      "upper_bound": 379,
+      "within_bound": true,
+      "response_sha256": "135c079acc6f00311fe1c79347708943536729d5de677e9d1142ce6e434422c2"
+    },
+    {
+      "domain": "mmbench",
+      "base_id": "1657",
+      "native_count": 234,
+      "actual_prompt_tokens": 234,
+      "difference": 0,
+      "upper_bound": 490,
+      "within_bound": true,
+      "response_sha256": "7ba03d3ffbf1aaf47aa359507531997647e434d93989978a1d45d4f55f5db6bd"
+    },
+    {
+      "domain": "mmbench",
+      "base_id": "75",
+      "native_count": 290,
+      "actual_prompt_tokens": 290,
+      "difference": 0,
+      "upper_bound": 546,
+      "within_bound": true,
+      "response_sha256": "7b7727ab5dd4e28571027c080dcbac96f614be99a475c85aca1f68780fffeb62"
+    },
+    {
+      "domain": "mmbench",
+      "base_id": "448",
+      "native_count": 294,
+      "actual_prompt_tokens": 294,
+      "difference": 0,
+      "upper_bound": 550,
+      "within_bound": true,
+      "response_sha256": "ed5c49cf344cf39a058badb9494c60819a297dc5c5749d6b899d0f437cddfda1"
+    },
+    {
+      "domain": "mmbench",
+      "base_id": "3427",
+      "native_count": 242,
+      "actual_prompt_tokens": 242,
+      "difference": 0,
+      "upper_bound": 498,
+      "within_bound": true,
+      "response_sha256": "0a7a729087228d2add682989299c8aaecee5566406f3f3bf0d623b7de2b844ec"
+    },
+    {
+      "domain": "mmstar",
+      "base_id": "275",
+      "native_count": 523,
+      "actual_prompt_tokens": 523,
+      "difference": 0,
+      "upper_bound": 779,
+      "within_bound": true,
+      "response_sha256": "53804ab598a1fc992b8896fe1de362f90e3792c2bbd88dcf5d216f0bcd7ebc52"
+    },
+    {
+      "domain": "mmstar",
+      "base_id": "41",
+      "native_count": 284,
+      "actual_prompt_tokens": 284,
+      "difference": 0,
+      "upper_bound": 540,
+      "within_bound": true,
+      "response_sha256": "39438cfa329a0c73fe218e21aa0731e5c82b256d891de49c40c5a11d2b03fd75"
+    },
+    {
+      "domain": "mmstar",
+      "base_id": "441",
+      "native_count": 245,
+      "actual_prompt_tokens": 245,
+      "difference": 0,
+      "upper_bound": 501,
+      "within_bound": true,
+      "response_sha256": "87e20a1fd849f530d52a3ab03ce137762185f6692354466237dcbbeca786b70a"
+    },
+    {
+      "domain": "mmstar",
+      "base_id": "639",
+      "native_count": 211,
+      "actual_prompt_tokens": 211,
+      "difference": 0,
+      "upper_bound": 467,
+      "within_bound": true,
+      "response_sha256": "6ad8ed42115335a26f0b08b2a61a12df71881a2658b427031542821501421913"
+    },
+    {
+      "domain": "mmstar",
+      "base_id": "976",
+      "native_count": 262,
+      "actual_prompt_tokens": 262,
+      "difference": 0,
+      "upper_bound": 518,
+      "within_bound": true,
+      "response_sha256": "d4e873b4c8e264cf92be53f0643f421e4863cc748113524e37dfc9800815cb82"
+    },
+    {
+      "domain": "mmstar",
+      "base_id": "479",
+      "native_count": 261,
+      "actual_prompt_tokens": 261,
+      "difference": 0,
+      "upper_bound": 517,
+      "within_bound": true,
+      "response_sha256": "a8e5d9c81a34dae65cca093164efb9208b3e9412efc8d331b01bb5e9919b08c9"
+    }
+  ]
+}

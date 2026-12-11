@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "palette": "custom",
+  "style": "clean_open",
+  "language": "en",
+  "output_format": "pdf",
+  "colors": [
+    "#2B6CB0",
+    "#2E7D52",
+    "#C86D2D",
+    "#B83B48",
+    "#6D4C9E",
+    "#5C738A",
+    "#B5892E"
+  ]
+}

@@ -1,0 +1,218 @@
+[
+  {
+    "index": 0,
+    "domain": "lawqa",
+    "base_id": "lawQA/test/49774",
+    "stratum": "wrong"
+  },
+  {
+    "index": 1,
+    "domain": "finqa",
+    "base_id": "FinQA/dev/UNP/2008/page_79.pdf-3",
+    "stratum": "wrong"
+  },
+  {
+    "index": 2,
+    "domain": "mmbench",
+    "base_id": "3346",
+    "stratum": "correct"
+  },
+  {
+    "index": 3,
+    "domain": "mmstar",
+    "base_id": "102",
+    "stratum": "wrong"
+  },
+  {
+    "index": 4,
+    "domain": "lawqa",
+    "base_id": "lawQA/test/52765",
+    "stratum": "correct"
+  },
+  {
+    "index": 5,
+    "domain": "finqa",
+    "base_id": "FinQA/dev/PKG/2009/page_65.pdf-2",
+    "stratum": "correct"
+  },
+  {
+    "index": 6,
+    "domain": "mmbench",
+    "base_id": "3452",
+    "stratum": "correct"
+  },
+  {
+    "index": 7,
+    "domain": "mmstar",
+    "base_id": "191",
+    "stratum": "correct"
+  },
+  {
+    "index": 8,
+    "domain": "lawqa",
+    "base_id": "lawQA/test/50437",
+    "stratum": "correct"
+  },
+  {
+    "index": 9,
+    "domain": "finqa",
+    "base_id": "FinQA/dev/HWM/2016/page_40.pdf-1",
+    "stratum": "correct"
+  },
+  {
+    "index": 10,
+    "domain": "mmbench",
+    "base_id": "3245",
+    "stratum": "wrong"
+  },
+  {
+    "index": 11,
+    "domain": "mmstar",
+    "base_id": "1296",
+    "stratum": "correct"
+  },
+  {
+    "index": 12,
+    "domain": "lawqa",
+    "base_id": "lawQA/test/50267",
+    "stratum": "correct"
+  },
+  {
+    "index": 13,
+    "domain": "finqa",
+    "base_id": "FinQA/dev/ETR/2002/page_24.pdf-3",
+    "stratum": "correct"
+  },
+  {
+    "index": 15,
+    "domain": "mmstar",
+    "base_id": "846",
+    "stratum": "correct"
+  },
+  {
+    "index": 17,
+    "domain": "finqa",
+    "base_id": "FinQA/dev/UA/2015/page_71.pdf-2",
+    "stratum": "wrong"
+  },
+  {
+    "index": 18,
+    "domain": "mmbench",
+    "base_id": "863",
+    "stratum": "correct"
+  },
+  {
+    "index": 19,
+    "domain": "mmstar",
+    "base_id": "250",
+    "stratum": "wrong"
+  },
+  {
+    "index": 21,
+    "domain": "finqa",
+    "base_id": "FinQA/dev/CDNS/2006/page_30.pdf-4",
+    "stratum": "wrong"
+  },
+  {
+    "index": 23,
+    "domain": "mmstar",
+    "base_id": "1120",
+    "stratum": "wrong"
+  },
+  {
+    "index": 28,
+    "domain": "lawqa",
+    "base_id": "lawQA/test/50909",
+    "stratum": "wrong"
+  },
+  {
+    "index": 29,
+    "domain": "finqa",
+    "base_id": "FinQA/dev/PPG/2011/page_70.pdf-2",
+    "stratum": "wrong"
+  },
+  {
+    "index": 35,
+    "domain": "mmstar",
+    "base_id": "967",
+    "stratum": "wrong"
+  },
+  {
+    "index": 37,
+    "domain": "finqa",
+    "base_id": "FinQA/dev/MRO/2009/page_139.pdf-1",
+    "stratum": "wrong"
+  },
+  {
+    "index": 39,
+    "domain": "mmstar",
+    "base_id": "84",
+    "stratum": "wrong"
+  },
+  {
+    "index": 41,
+    "domain": "finqa",
+    "base_id": "FinQA/dev/BLL/2007/page_35.pdf-1",
+    "stratum": "wrong"
+  },
+  {
+    "index": 42,
+    "domain": "mmbench",
+    "base_id": "3222",
+    "stratum": "wrong"
+  },
+  {
+    "index": 44,
+    "domain": "lawqa",
+    "base_id": "lawQA/test/48704",
+    "stratum": "wrong"
+  },
+  {
+    "index": 47,
+    "domain": "mmstar",
+    "base_id": "747",
+    "stratum": "wrong"
+  },
+  {
+    "index": 48,
+    "domain": "lawqa",
+    "base_id": "lawQA/test/52392",
+    "stratum": "wrong"
+  },
+  {
+    "index": 60,
+    "domain": "lawqa",
+    "base_id": "lawQA/test/49485",
+    "stratum": "wrong"
+  },
+  {
+    "index": 68,
+    "domain": "lawqa",
+    "base_id": "lawQA/test/47855",
+    "stratum": "wrong"
+  },
+  {
+    "index": 78,
+    "domain": "mmbench",
+    "base_id": "3609",
+    "stratum": "wrong"
+  },
+  {
+    "index": 82,
+    "domain": "mmbench",
+    "base_id": "3457",
+    "stratum": "wrong"
+  },
+  {
+    "index": 98,
+    "domain": "mmbench",
+    "base_id": "1488",
+    "stratum": "wrong"
+  },
+  {
+    "index": 114,
+    "domain": "mmbench",
+    "base_id": "3668",
+    "stratum": "wrong"
+  }
+]
